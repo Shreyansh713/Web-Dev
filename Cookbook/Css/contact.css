@@ -1,0 +1,62 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    background-color: aliceblue;
+    font-family: cursive;
+}
+
+#left {
+    margin: auto;
+}
+
+#right {
+    margin: auto;
+}
+.vertical-center {
+    margin-top: 100px;
+    width: 2px;
+    height: 250px;
+    background-color: black;
+}
+.left-inner {
+    margin-top: 100px;
+    margin-left: 50px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+#pin {
+    text-align: center;
+}
+
+.right-inner {
+    margin-top: 100px;
+    margin-right: 50px;
+}
+
+.address-section {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+* {
+    font-family: cursive;
+}
+h3 {
+    padding-bottom: 2px;
+}
+
